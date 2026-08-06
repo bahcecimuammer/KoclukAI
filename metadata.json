@@ -1,0 +1,6 @@
+{
+  "name": "Eğitim Koçu - Öğrenci Performans Portalı",
+  "description": "Türkiye'nin bilimsel eğitim koçluğu platformu. LGS, YKS (TYT/AYT) ve okul öğrencileri için öğrenci analizi, deneme takibi, haftalık ders programı, veli raporları ve AI koçluk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
